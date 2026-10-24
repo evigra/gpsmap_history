@@ -3,25 +3,47 @@
         <table>
             <tr>
                 <td>
-                    <div>
-                        <button aria-expanded="true" class="o_dropdown_toggler_btn btn btn-sm dropdown-toggle" data-toggle="dropdown">
+                    <div class="dropdown">
+                        <button
+                            type="button"
+                            class="o_dropdown_toggler_btn btn btn-sm dropdown-toggle"
+                            data-bs-toggle="dropdown"
+                            aria-expanded="false"
+                            title="Seleccionar filtro">
+
                             <span class="fa fa-bars"></span>
                         </button>
+
                         <ul class="dropdown-menu o_group_by_menu" role="menu">
-                            <li filter="Report" class="type_report select">Report</li>
-                            <li filter="Movement" class="type_report">Movement</li>
-                            <li filter="Stopped" class="type_report">Stopped</li>
-                            <li filter="Offline" class="type_report">OffLine</li>
-                            <li filter="Alarm" class="type_report">Alarm</li>
-                            <li filter="Alarm_PowerCut" class="type_report">Alarm Power Cut</li>
-                            <li filter="Alarm_PowerOff" class="type_report">Alarm Power Off</li>
+                            <li><a href="#" filter="Report" class="dropdown-item type_report select">Report</a></li>
+                            <li><a href="#" filter="Movement" class="dropdown-item type_report">Movement</a></li>
+                            <li><a href="#" filter="Stopped" class="dropdown-item type_report">Stopped</a></li>
+                            <li><a href="#" filter="Offline" class="dropdown-item type_report">OffLine</a></li>
+                            <li><a href="#" filter="Alarm" class="dropdown-item type_report">Alarm</a></li>
+                            <li><a href="#" filter="Alarm_PowerCut" class="dropdown-item type_report">Alarm Power Cut</a></li>
+                            <li><a href="#" filter="Alarm_PowerOff" class="dropdown-item type_report">Alarm Power Off</a></li>
                         </ul>
                     </div>
                 </td>
-                <td class="filtro"><input id="start" name="start" type="text" placeholder="0000-00-00 00:00:00" value=""/></td>
-                <td class="filtro"><input id="end" name="end" type="text" placeholder="0000-00-00 00:00:00"  value=""/></td>
+
+                <td class="filtro">
+                    <input id="start" name="start" type="text"
+                           placeholder="0000-00-00 00:00:00" value=""/>
+                </td>
+
+                <td class="filtro">
+                    <input id="end" name="end" type="text"
+                           placeholder="0000-00-00 00:00:00" value=""/>
+                </td>
+
                 <td>
-                    <button id="action_search" custom="click" string="ADD pruea" class="btn btn-secondary" aria-label="View kanban"  title="" tabindex="-1" type="button">
+                    <button id="action_search"
+                            custom="click"
+                            string="ADD pruea"
+                            class="btn btn-secondary"
+                            aria-label="View kanban"
+                            type="button">
+
                         <span class="fa fa-search"></span>
                     </button>
                 </td>

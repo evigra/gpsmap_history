@@ -23,6 +23,15 @@ odoo.define('gpsmap_history.action', function (require) {
                 this.positions_search();
                 isimulacion = 1;
             },
+            'click .type_report': function (e) {
+                e.preventDefault();
+
+                var objeto = e.currentTarget;
+                var filtro = objeto.getAttribute("filter");
+
+                this.$(".type_report").removeClass("select");
+                this.$(".type_report[filter='" + filtro + "']").addClass("select");
+            },
             'click button#action_play': function (e) {
                 if(_.size(this.data_positions)>0)
                 {
@@ -84,8 +93,7 @@ odoo.define('gpsmap_history.action', function (require) {
             var start_time = this.$("input#start").val();
             var end_time = this.$("input#end").val();
 
-            var filter = this.$("li[class = 'type_report select']").attr("filter");
-
+            var filter = this.$("a.type_report.select").attr("filter");
             var option_args = {
                 "domain":[start_time, end_time, filter],
             };
